@@ -1,16 +1,42 @@
-## Hi there 👋
+Hi, I’m Costache Ariton 👋
 
-<!--
-**hustlertechAI/hustlertechAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cyber Security Enthusiast
 
-Here are some ideas to get you started:
+🤖 AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 IT Technician
+
+🚀 Building Open-Source Projects
+
+Current Projects
+
+* AI Form Coach
+* Cyber Security Toolkit
+* AI Social Media Assistant
+
+Skills
+
+* IT Support
+* Computer Hardware
+* Networking
+* Cyber Security
+* Artificial Intelligence
+* Digital Marketing
+
+Connect With Me
+
+LinkedIn:
+https://www.linkedin.com/in/costache-ariton-b3b271166
+
+Instagram:
+https://www.instagram.com/cybrhust
+
+TikTok:
+https://www.tiktok.com/@hustlertech86
+
+Goals for 2026
+
+* Build useful AI applications
+* Learn Cyber Security professionally
+* Contribute to Open Source
+* Grow Hustler Tech

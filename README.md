@@ -29,7 +29,8 @@ LinkedIn:
 https://www.linkedin.com/in/costache-ariton-b3b271166
 
 Instagram:
-https://www.instagram.com/cybrhust
+Instagram:
+https://www.instagram.com/hustlertech.ai
 
 TikTok:
 https://www.tiktok.com/@hustlertech86
